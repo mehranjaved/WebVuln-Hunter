@@ -15,4 +15,4 @@ psycopg[binary]>=3.2,<4
 # CVSS v4.0 scoring implementation (Red Hat Product Security)
 cvss==3.6 
 
-itsdangrous
+itsdangerous
